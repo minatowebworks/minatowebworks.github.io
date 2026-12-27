@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4e5df">
+  <link rel="icon" href="../../awai.svg" type="image/svg+xml">
+  <style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+  <title>診療時間・アクセス・WEB予約｜あわいスキンクリニック（デモサイト）</title>
+  <meta name="description" content="あわいスキンクリニックの診療時間、花坂駅からの道順、WEB予約。架空のクリニックのデモサイトです。">
+  <script type="module" crossorigin src="../../assets/clinic-hNMaI4-f.js"></script>
+  <script type="module" crossorigin src="../../assets/main-FICwH7xL.js"></script>
+  <link rel="stylesheet" crossorigin href="../../assets/main-BiNZ8klo.css">
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="header">
+    <a class="name" href="../">あわい<wbr><small>スキンクリニック</small></a>
+    <nav class="nav" aria-label="メインメニュー">
+      <a href="../treatments/">施術・料金</a>
+      <a href="../clinic/">当院について</a>
+      <a href="../first-visit/">初めての方へ</a>
+      <a href="../access/" aria-current="page">診療時間・アクセス</a>
+    </nav>
+    <a class="header-tel" href="tel:0450000000">045-000-0000</a>
+    <a class="header-book" href="../access/#reserve">WEB予約</a>
+    <button class="menu-open" type="button" data-menu-open aria-haspopup="dialog">メニュー</button>
+  </header>
+  <dialog class="menu" data-menu aria-label="メニュー">
+    <div class="menu-top"><p class="name">あわい<wbr><small>スキンクリニック</small></p><button type="button" data-menu-close>閉じる</button></div>
+    <nav aria-label="メニュー">
+      <a href="../">ホーム</a>
+      <a href="../treatments/">施術・料金</a>
+      <a href="../clinic/">当院について</a>
+      <a href="../first-visit/">初めての方へ</a>
+      <a href="../access/" aria-current="page">診療時間・アクセス</a>
+    </nav>
+    <div class="menu-actions">
+      <a class="button" href="../access/#reserve">WEB予約</a>
+      <a class="button button-quiet" href="tel:0450000000">電話 045-000-0000</a>
+    </div>
+  </dialog>
+  <main id="main">
+    <div class="head head-plain">
+      <div class="head-text">
+        <p class="crumbs"><a href="../">ホーム</a><span>診療時間・アクセス</span></p>
+        <h1>診療時間・アクセス</h1>
+        <p class="status" data-status hidden></p>
+      </div>
+      <div class="head-hours">
+        <table class="hours" data-hours>
+          <caption class="sr-only">曜日ごとの診療時間</caption>
+          <thead><tr><th scope="col"><span class="sr-only">時間</span></th><th scope="col">月</th><th scope="col">火</th><th scope="col">水</th><th scope="col">木</th><th scope="col">金</th><th scope="col">土</th><th scope="col">日</th><th scope="col">祝</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">10:30–18:30</th><td><i class="on"></i><span class="sr-only">診療</span></td><td><i class="on"></i><span class="sr-only">診療</span></td><td><i class="on"></i><span class="sr-only">診療</span></td><td><i class="off"></i><span class="sr-only">休診</span></td><td><i class="on"></i><span class="sr-only">診療</span></td><td><i class="on"></i><span class="sr-only">診療</span></td><td><i class="on"></i><span class="sr-only">診療</span></td><td><i class="on"></i><span class="sr-only">診療</span></td></tr>
+            <tr><th scope="row">18:30–19:30</th><td><i class="on"></i><span class="sr-only">診療</span></td><td><i class="on"></i><span class="sr-only">診療</span></td><td><i class="on"></i><span class="sr-only">診療</span></td><td><i class="off"></i><span class="sr-only">休診</span></td><td><i class="on"></i><span class="sr-only">診療</span></td><td><i class="off"></i><span class="sr-only">休診</span></td><td><i class="off"></i><span class="sr-only">休診</span></td><td><i class="off"></i><span class="sr-only">休診</span></td></tr>
+          </tbody>
+        </table>
+        <p class="small">休診日は木曜と年末年始です。木曜が祝日の場合も休診します。</p>
+      </div>
+    </div>
+
+    <section class="grid reserve" id="reserve" aria-labelledby="reserve-title">
+      <div class="reserve-head">
+        <h2 id="reserve-title">WEB予約</h2>
+        <p>○の時間からお選びください。当日のご予約は、お電話で受け付けています。</p>
+        <p><a class="tel" href="tel:0450000000">045-000-0000</a></p>
+      </div>
+      <form class="form" data-form novalidate>
+        <noscript><p>WEB予約にはJavaScriptが必要です。お電話でご予約ください。</p></noscript>
+        <div class="fields">
+          <fieldset>
+            <legend>ご来院</legend>
+            <div class="either">
+              <label><input type="radio" name="visit" value="初めて" checked><span>初めて</span></label>
+              <label><input type="radio" name="visit" value="2回目以降"><span>2回目以降</span></label>
+            </div>
+          </fieldset>
+          <p>
+            <label for="f-topic">ご予約の内容</label>
+            <select id="f-topic" name="topic">
+              <option>相談したい</option>
+              <option>しみ・そばかす</option>
+              <option>しわ・ほうれい線</option>
+              <option>ニキビ・ニキビ跡</option>
+              <option>毛穴の開き</option>
+              <option>赤み・くすみ</option>
+              <option>医療脱毛</option>
+            </select>
+          </p>
+        </div>
+        <fieldset class="slots" aria-describedby="error-slot">
+          <legend>日時</legend>
+          <div class="slots-bar">
+            <button type="button" data-turn="-1">前の週</button>
+            <p data-range aria-live="polite"></p>
+            <button type="button" data-turn="1">次の週</button>
+          </div>
+          <table>
+            <thead><tr data-days></tr></thead>
+            <tbody data-times></tbody>
+          </table>
+          <p class="slots-note"><span><i class="on" aria-hidden="true"></i>予約できます</span><span><i class="off" aria-hidden="true"></i>予約できません</span></p>
+          <p class="chosen" data-chosen aria-live="polite">日時はまだ選ばれていません。</p>
+          <p class="error" data-error="slot" id="error-slot"></p>
+        </fieldset>
+        <div class="fields">
+          <p><label for="f-name">お名前</label><input id="f-name" name="name" type="text" autocomplete="name" aria-describedby="error-name"><span class="error" data-error="name" id="error-name"></span></p>
+          <p><label for="f-tel">電話番号</label><input id="f-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="error-tel"><span class="error" data-error="tel" id="error-tel"></span></p>
+        </div>
+        <div class="form-end">
+          <button class="button" type="submit">この内容で予約する</button>
+          <p class="small">デモのため、入力した内容は送信も保存もされません。</p>
+        </div>
+      </form>
+      <div class="done" data-done tabindex="-1" hidden>
+        <h3>ご予約を受け付けました</h3>
+        <dl class="lines" data-summary></dl>
+        <p>これはデモの完了画面です。実際の予約は行われていません。</p>
+        <button class="button button-quiet" type="button" data-again>予約画面に戻る</button>
+      </div>
+    </section>
+
+    <section class="grid way" id="way" aria-labelledby="way-title">
+      <img src="../../img/w-avenue-1400.webp" srcset="../../img/w-avenue-800.webp 800w, ../../img/w-avenue-1400.webp 1400w" sizes="(min-width: 900px) 54vw, 90vw" width="1400" height="1479" alt="クリニックの近くの通り" loading="lazy" data-fade>
+      <div class="way-text" data-fade>
+        <h2 id="way-title">アクセス</h2>
+        <address>〒000-0000<br>神奈川県横浜市渚野区花坂町<wbr><span class="nb">1-4-2</span><br>花坂テラス3階</address>
+        <dl class="lines">
+          <div><dt>電車</dt><dd>花坂駅の東口を出て、右に進みます。1階に花屋のある建物の3階です。徒歩2分。</dd></div>
+          <div><dt>車</dt><dd>専用の駐車場はありません。近くの有料駐車場をご利用ください。</dd></div>
+          <div><dt>建物</dt><dd>エレベーターがあります。車いすの方は、ご予約のときにお知らせください。</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-clinic">
+      <p class="name">あわい<wbr><small>スキンクリニック</small></p>
+      <address>〒000-0000<br>神奈川県横浜市渚野区花坂町<wbr><span class="nb">1-4-2</span><br>花坂テラス3階</address>
+      <p><a href="tel:0450000000">045-000-0000</a></p>
+    </div>
+    <dl class="footer-hours">
+      <div><dt>平日</dt><dd>10:30–19:30</dd></div>
+      <div><dt>土日祝</dt><dd>10:30–18:30</dd></div>
+      <div><dt>休診日</dt><dd>木曜、年末年始</dd></div>
+    </dl>
+    <nav aria-label="フッターメニュー">
+      <a href="../">ホーム</a>
+      <a href="../treatments/">施術・料金</a>
+      <a href="../clinic/">当院について</a>
+      <a href="../first-visit/">初めての方へ</a>
+      <a href="../access/">診療時間・アクセス</a>
+      <a href="../access/#reserve">WEB予約</a>
+    </nav>
+    <div class="footer-notes">
+      <p>このサイトはデモです。クリニック、人物、経歴、住所、電話番号、料金、お知らせは架空のもので、写真はイメージです。</p>
+      <details>
+        <summary>写真の撮影者</summary>
+        <p>Unsplash: <a href="https://unsplash.com/photos/XYGuytPoYHI">CRYSTALWEED cannabis</a>, <a href="https://unsplash.com/photos/SvR1EGR84B0">Sanibell BV</a>, <a href="https://unsplash.com/photos/AJ1xeSGWfms">Dima Solomin</a>, <a href="https://unsplash.com/photos/FDRaYqiTY1k">Mathilde Langevin</a>, <a href="https://unsplash.com/photos/w1jvfJufUNg">Sam Moghadam</a>, <a href="https://unsplash.com/photos/JiqTLjzEH18">Jocelyn Morales</a>, <a href="https://unsplash.com/photos/jH05wxjmAWE">Caroline Badran</a>, <a href="https://unsplash.com/photos/GDPucklYq6s">Declan Sun</a>, <a href="https://unsplash.com/photos/6xlyKFFvufg">Atikah Akhtar</a>, <a href="https://unsplash.com/photos/T7dztTEfLzU">JIRAN FAMILY</a>, <a href="https://unsplash.com/photos/qoerjMuhu8M">Mia Moessinger</a>, <a href="https://unsplash.com/photos/rahn3vBxPns">Daniel Newman</a></p>
+      </details>
+    </div>
+  </footer>
+  <nav class="bar" aria-label="電話と予約">
+    <a href="tel:0450000000">電話する</a>
+    <a href="../access/#reserve">WEB予約</a>
+  </nav>
+</body>
+</html>
